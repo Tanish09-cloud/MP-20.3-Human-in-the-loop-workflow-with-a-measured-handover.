@@ -1,4 +1,4 @@
-human-in-the-loop-triage
+Human-in-the-loop-triage
 
 **Formal title:** System-Level Evaluation of Human-in-the-Loop Workflows with Automation-Bias Measurement
 
